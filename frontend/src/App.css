@@ -1,0 +1,358 @@
+/* Global page styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0f2f5;
+}
+
+/* Main container */
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Navigation styling */
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #007bff;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Form container */
+.form-container {
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #0066ff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.form-container button:hover {
+  background: #004ee0;
+}
+
+/* Task card */
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f8fa;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 8px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.task-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.status {
+  font-size: 14px;
+  margin-top: 4px;
+  color: gray;
+}
+
+/* Buttons inside tasks */
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.btn-green {
+  background: #28a745;
+  color: white;
+}
+
+.btn-green:hover {
+  background: #1e7e34;
+}
+
+.btn-red {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-red:hover {
+  background: #c82333;
+}
+
+/* Add task input */
+.add-task-container {
+  margin-bottom: 15px;
+}
+
+.add-task-container input {
+  padding: 10px;
+  border-radius: 8px;
+  width: 70%;
+  border: 1px solid #ccc;
+}
+
+.add-task-container button {
+  padding: 10px 15px;
+  background: #28a745;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.add-task-container button:hover {
+  background: #1e7e34;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #ff5252;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.logout-btn:hover {
+  background: #e84141;
+}
+
+/* Loading text */
+.loading {
+  color: #0066ff;
+  margin-bottom: 10px;
+}
+
+
+/* Fade/slide animation for task add */
+.task-card {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Slide out animation for delete */
+.task-remove {
+  animation: slideOut 0.3s forwards ease-in;
+}
+
+@keyframes slideOut {
+  from { opacity: 1; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(50px); }
+}
+
+/* Dark Mode */
+.dark {
+  background: #1a1a1a !important;
+  color: white !important;
+}
+
+.dark .app-container {
+  background: #333 !important;
+  color: white !important;
+}
+
+.dark input,
+.dark button,
+.dark .task-card {
+  background: #444;
+  color: white;
+  border-color: #555;
+}
+
+.dark .task-card {
+  box-shadow: none;
+}
+
+/* ----------------------------- */
+/* Login & Register Form Styling */
+/* ----------------------------- */
+
+.form-container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Input boxes */
+.input-box {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.input-box:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+/* Submit button */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background: #0066ff;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.btn-submit:hover {
+  background: #004ed1;
+}
+
+/* Form Messages */
+.error-msg {
+  margin-top: 10px;
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.success-msg {
+  margin-top: 10px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Dark Mode Form */
+.dark .form-container {
+  background: #2c2c2c;
+}
+
+.dark .input-box {
+  background: #444;
+  color: white;
+  border-color: #666;
+}
+
+.dark .btn-submit {
+  background: #0056d6;
+}
+
+.dark .btn-submit:hover {
+  background: #0046b0;
+}
+
+.dark .error-msg,
+.dark .success-msg {
+  color: #f8f8f8;
+}
+
+/* Search bar and dropdown row */
+.search-sort-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.sort-dropdown {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Add task row */
+.add-task-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Priority + Category dropdowns */
+.priority-dropdown,
+.category-dropdown {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Add button */
+.add-btn {
+  padding: 10px 15px;
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #1e7e34;
+}
+
+/* Dark mode support for inputs & dropdowns */
+.dark .search-input,
+.dark .sort-dropdown,
+.dark .task-input,
+.dark .priority-dropdown,
+.dark .category-dropdown {
+  background: #444;
+  color: white;
+  border: 1px solid #666;
+}
+
+.dark .add-btn {
+  background: #1e7e34;
+}
